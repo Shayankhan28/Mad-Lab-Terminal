@@ -233,6 +233,5 @@ This project was developed as an academic terminal submission. All rights reserv
 
 ---
 
-<div align="center">
-Made with ❤️ by <strong>M. Shayan Khan</strong> — FA23-BSE-052
+<div align="center"> <strong>M. Shayan Khan</strong> — FA23-BSE-052
 </div>
